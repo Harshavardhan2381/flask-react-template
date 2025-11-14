@@ -1,0 +1,122 @@
+.TaskForm-container {
+  margin-bottom: 2rem;
+}
+
+.TaskForm {
+  background: white;
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.TaskForm-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.TaskForm-error {
+  background-color: #fee;
+  border: 1px solid #fcc;
+  border-radius: 4px;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  color: #c33;
+  font-size: 0.875rem;
+}
+
+.TaskForm-field {
+  margin-bottom: 1.5rem;
+}
+
+.TaskForm-label {
+  display: block;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.TaskForm-required {
+  color: #ef4444;
+}
+
+.TaskForm-input,
+.TaskForm-textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.TaskForm-input:focus,
+.TaskForm-textarea:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.TaskForm-input:disabled,
+.TaskForm-textarea:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+}
+
+.TaskForm-textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.TaskForm-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.TaskForm-button {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.TaskForm-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.TaskForm-button:not(:disabled):hover {
+  transform: translateY(-1px);
+}
+
+.TaskForm-button:not(:disabled):active {
+  transform: translateY(0);
+}
+
+.TaskForm-button-cancel {
+  background-color: #f3f4f6;
+  color: #333;
+}
+
+.TaskForm-button-cancel:hover:not(:disabled) {
+  background-color: #e5e7eb;
+}
+
+.TaskForm-button-submit {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 2px 4px rgba(102, 126, 234, 0.3);
+}
+
+.TaskForm-button-submit:hover:not(:disabled) {
+  box-shadow: 0 4px 8px rgba(102, 126, 234, 0.4);
+}
